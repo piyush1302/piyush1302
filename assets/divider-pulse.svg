@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 18" width="100%" role="img" aria-label="Animated section divider">
+  <defs>
+    <linearGradient id="baseLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#1e293b" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#1e293b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#10b981" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes scan {
+      0% { transform: translateX(-280px); }
+      100% { transform: translateX(1200px); }
+    }
+    .scanner { animation: scan 4.2s ease-in-out infinite; }
+  </style>
+  <rect x="0" y="8" width="1200" height="2" fill="url(#baseLine)"/>
+  <rect x="0" y="7" width="280" height="4" rx="2" fill="url(#pulseBeam)" class="scanner"/>
+</svg>

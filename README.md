@@ -1,10 +1,8 @@
+<p align="center">
+  <img src="assets/hero-banner.svg" alt="Piyush Pawar - Principal DevOps Architect, Cloud & AI Infrastructure Leader, Forward Deployed Engineer" width="100%" />
+</p>
+
 <div align="center">
-
-# Piyush Pawar | Senior & Principal DevOps Architect, Cloud & AI Infrastructure Leader, Forward Deployed Engineer
-
-**Architecting 100+ Workload Enterprise Cloud Migrations, Zero-Trust Landing Zones, Production AI/Agentic Platforms & High-Velocity DevSecOps**
-
-*11+ Years of Experience • Business-First Systems Architecture • Pre-Sales to Production Execution • Enterprise AI & AIOps*
 
 [![Azure Architect](https://img.shields.io/badge/Microsoft_Azure-Enterprise_CAF_%26_Landing_Zones-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](#enterprise-governance-identity--caf-management-hierarchy)
 [![Terraform & IaC](https://img.shields.io/badge/Terraform-Modular_IaC_%26_Drift_Control-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)](#terraform-landing-zone-automation--devsecops)
@@ -14,7 +12,7 @@
 
 </div>
 
----
+<p align="center"><img src="assets/divider-pulse.svg" alt="" width="100%" /></p>
 
 ## Executive Summary
 
@@ -137,17 +135,9 @@ flowchart TD
 
 ## Enterprise Hub-and-Spoke Networking & Defense-in-Depth
 
-```mermaid
-flowchart TD
-    OnPrem["On-Premises Datacenter"] <-->|"ExpressRoute / S2S VPN"| GW["GatewaySubnet - ER/VPN"]
-    subgraph HUB["HUB VNet - Central Connectivity"]
-        GW --- FW["Azure Firewall / NVA Inspection"]
-        FW --- PDNS["Central Private DNS Zones"]
-    end
-
-    FW -->|"VNet Peering + UDR 0.0.0.0/0 -> Firewall"| S1["Spoke 1: App & AI Workloads VNet<br/>App Tier | DB Tier | GPU AKS | Private Endpoints"]
-    FW -->|"VNet Peering + UDR 0.0.0.0/0 -> Firewall"| S2["Spoke 2: Shared Services VNet<br/>CI/CD Runners | Azure Bastion | Security Tools"]
-```
+<p align="center">
+  <img src="assets/hub-spoke-animated.svg" alt="Animated Enterprise Hub-and-Spoke Networking and Zero-Trust Traffic Flow" width="100%" />
+</p>
 
 ### Core Networking Controls
 - **IPAM & CIDR Discipline:** Full audit of on-premises CIDR allocations prior to provisioning to guarantee **zero overlapping IP ranges** across hybrid VNets.
@@ -170,15 +160,9 @@ flowchart TD
 
 ### Infrastructure as Code (IaC) & Drift Detection Pipeline
 
-```mermaid
-flowchart LR
-    G["Terraform Git Repo"] --> L["tflint & terraform fmt"]
-    L --> S["Security Scan<br/>tfsec | Checkov | Trivy"]
-    S --> C["Cost Estimate<br/>Infracost"]
-    C --> P["Terraform Plan &<br/>Drift Check"]
-    P --> A["Manual Peer Approval<br/>Prod Gate"]
-    A --> D["Terraform Apply<br/>Azure Blob Locked State"]
-```
+<p align="center">
+  <img src="assets/devsecops-ai-pipeline.svg" alt="Animated Terraform Landing Zone and DevSecOps Pipeline" width="100%" />
+</p>
 
 - **Zero-Trust Remote State:** State files stored in private Azure Storage Accounts with **blob lease locking**, encryption at rest (CMK), network isolation, and **Least-Privilege Managed Identities** (zero static SAS tokens or SPN secrets).
 - **Versioned Modularity:** Reusable, parameterized Terraform modules pinned with strict **semantic versioning** across Landing Zones.
@@ -195,7 +179,7 @@ flowchart LR
   5. **Deploy & Apply:** Idempotent deployment with VM Custom Data / `cloud-init` bootstrapping for middleware & security agents.
   6. **Automated Rollback:** Pre-validated rollback triggers on health-check or deployment failure.
 
----
+<p align="center"><img src="assets/divider-pulse.svg" alt="" width="100%" /></p>
 
 ## Forward Deployed Engineering (FDE) & Enterprise AI Architecture
 
@@ -249,7 +233,7 @@ flowchart LR
 - **RACI & Escalation Governance:** Clear ownership mapping (**R**esponsible, **A**ccountable, **C**onsulted, **I**nformed) paired with tiered **SLA Escalation Matrices** for blockers or contract breaches.
 - **Formal Transition & KT:** Runbook sign-offs, architecture walkthroughs, and shadow-to-reverse-shadow handover prior to BAU operational release.
 
----
+<p align="center"><img src="assets/divider-pulse.svg" alt="" width="100%" /></p>
 
 ## Technical Arsenal & Signature Initiatives
 

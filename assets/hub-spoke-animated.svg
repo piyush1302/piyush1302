@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" role="img" aria-label="Animated Enterprise Hub-and-Spoke Networking and Zero-Trust Architecture">
+  <defs>
+    <linearGradient id="netBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0d1526"/>
+    </linearGradient>
+    <linearGradient id="hubBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .mono { font-family: ui-monospace, "Cascadia Code", "SF Mono", Consolas, monospace; }
+
+    @keyframes dashMove {
+      to { stroke-dashoffset: -40; }
+    }
+    @keyframes shieldPulse {
+      0%, 100% { stroke-opacity: 0.55; }
+      50% { stroke-opacity: 1; }
+    }
+    .flow-line {
+      stroke-dasharray: 8 6;
+      animation: dashMove 1.8s linear infinite;
+    }
+    .fw-pulse {
+      animation: shieldPulse 2.4s ease-in-out infinite;
+    }
+  </style>
+
+  <!-- Canvas -->
+  <rect x="4" y="4" width="1192" height="392" rx="16" fill="url(#netBg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="34" y="38" fill="#38bdf8" font-size="12" font-weight="700" letter-spacing="1.2" class="mono">LIVE ARCHITECTURE FLOW  •  CENTRALIZED TRAFFIC INSPECTION &amp; PRIVATE PAAS</text>
+  <text x="1166" y="38" text-anchor="end" fill="#10b981" font-size="11.5" font-weight="700" class="mono">UDR: 0.0.0.0/0 → AZURE FIREWALL</text>
+
+  <!-- On-Premises Datacenter -->
+  <rect x="34" y="132" width="212" height="148" rx="12" fill="#0f172a" stroke="#64748b" stroke-width="1.4"/>
+  <text x="140" y="168" text-anchor="middle" fill="#f8fafc" font-size="15" font-weight="700" class="sans">On-Premises</text>
+  <text x="140" y="188" text-anchor="middle" fill="#f8fafc" font-size="15" font-weight="700" class="sans">Datacenter</text>
+  <rect x="54" y="206" width="172" height="26" rx="6" fill="#1e293b"/>
+  <text x="140" y="223" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">100+ Legacy Workloads</text>
+  <rect x="54" y="240" width="172" height="26" rx="6" fill="#1e293b"/>
+  <text x="140" y="257" text-anchor="middle" fill="#94a3b8" font-size="11" class="mono">IPAM Audited CIDRs</text>
+
+  <!-- Hybrid Link On-Prem -> Hub -->
+  <path id="hybridPath" d="M 246 206 L 392 137" fill="none" stroke="#38bdf8" stroke-width="2.2" class="flow-line"/>
+  <text x="304" y="150" text-anchor="middle" fill="#7dd3fc" font-size="10.5" font-weight="700" class="mono">ExpressRoute</text>
+  <text x="316" y="198" text-anchor="middle" fill="#7dd3fc" font-size="10.5" class="mono">/ S2S VPN</text>
+
+  <!-- Animated Packet on Hybrid Link -->
+  <circle r="4.5" fill="#38bdf8">
+    <animateMotion dur="2.2s" repeatCount="indefinite">
+      <mpath href="#hybridPath"/>
+    </animateMotion>
+  </circle>
+
+  <!-- HUB VNet -->
+  <rect x="366" y="64" width="356" height="296" rx="14" fill="#0b1324" stroke="url(#hubBorder)" stroke-width="2"/>
+  <text x="544" y="92" text-anchor="middle" fill="#f8fafc" font-size="15" font-weight="800" class="sans">HUB VNet (Central Connectivity)</text>
+
+  <!-- GatewaySubnet -->
+  <rect x="392" y="110" width="304" height="54" rx="9" fill="#111c33" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="544" y="133" text-anchor="middle" fill="#bae6fd" font-size="13" font-weight="700" class="sans">GatewaySubnet</text>
+  <text x="544" y="151" text-anchor="middle" fill="#94a3b8" font-size="11" class="mono">ExpressRoute / VPN Gateway</text>
+
+  <!-- Internal Hub link GW -> FW -->
+  <line x1="544" y1="164" x2="544" y2="184" stroke="#10b981" stroke-width="2" class="flow-line"/>
+
+  <!-- Azure Firewall / NVA -->
+  <rect x="392" y="184" width="304" height="76" rx="9" fill="#132238" stroke="#10b981" stroke-width="1.8" class="fw-pulse"/>
+  <text x="544" y="210" text-anchor="middle" fill="#34d399" font-size="14" font-weight="800" class="sans">Azure Firewall Premium / NVA</text>
+  <text x="544" y="230" text-anchor="middle" fill="#d1fae5" font-size="11" class="mono">TLS Inspection • IDPS • Egress Control</text>
+  <text x="544" y="247" text-anchor="middle" fill="#94a3b8" font-size="10.5" class="mono">App Gateway / Front Door WAF Ingress</text>
+
+  <!-- Private DNS Zones -->
+  <rect x="392" y="278" width="304" height="60" rx="9" fill="#111c33" stroke="#818cf8" stroke-width="1.2"/>
+  <text x="544" y="303" text-anchor="middle" fill="#c7d2fe" font-size="13" font-weight="700" class="sans">Central Private DNS Zones</text>
+  <text x="544" y="322" text-anchor="middle" fill="#94a3b8" font-size="11" class="mono">privatelink.vaultcore / sql / openai</text>
+
+  <!-- Hub -> Spoke 1 Path -->
+  <path id="spoke1Path" d="M 696 212 C 760 212, 765 134, 834 134" fill="none" stroke="#10b981" stroke-width="2.2" class="flow-line"/>
+  <circle r="4.5" fill="#10b981">
+    <animateMotion dur="2s" repeatCount="indefinite">
+      <mpath href="#spoke1Path"/>
+    </animateMotion>
+  </circle>
+
+  <!-- Hub -> Spoke 2 Path -->
+  <path id="spoke2Path" d="M 696 232 C 760 232, 765 296, 834 296" fill="none" stroke="#818cf8" stroke-width="2.2" class="flow-line"/>
+  <circle r="4.5" fill="#818cf8">
+    <animateMotion dur="2.3s" repeatCount="indefinite">
+      <mpath href="#spoke2Path"/>
+    </animateMotion>
+  </circle>
+
+  <text x="774" y="220" text-anchor="middle" fill="#94a3b8" font-size="10" font-weight="700" class="mono">VNet Peering</text>
+  <text x="774" y="234" text-anchor="middle" fill="#fbbf24" font-size="10" font-weight="700" class="mono">+ UDR</text>
+
+  <!-- Spoke 1: App & AI Workloads -->
+  <rect x="834" y="64" width="332" height="142" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+  <text x="854" y="92" fill="#34d399" font-size="14" font-weight="800" class="sans">Spoke 1: App &amp; AI Workloads VNet</text>
+  <rect x="854" y="106" width="142" height="38" rx="7" fill="#162238"/>
+  <text x="925" y="129" text-anchor="middle" fill="#e2e8f0" font-size="11" class="mono">App &amp; DB Tiers</text>
+  <rect x="1006" y="106" width="142" height="38" rx="7" fill="#162238"/>
+  <text x="1077" y="129" text-anchor="middle" fill="#e2e8f0" font-size="11" class="mono">GPU AKS / vLLM</text>
+  <rect x="854" y="154" width="294" height="36" rx="7" fill="#0b2922" stroke="#10b981" stroke-opacity="0.45"/>
+  <text x="1001" y="176" text-anchor="middle" fill="#a7f3d0" font-size="11" class="mono">Private Endpoints (KV, SQL, Storage, OpenAI)</text>
+
+  <!-- Spoke 2: Shared Services -->
+  <rect x="834" y="222" width="332" height="138" rx="12" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="854" y="250" fill="#a5b4fc" font-size="14" font-weight="800" class="sans">Spoke 2: Shared Services VNet</text>
+  <rect x="854" y="264" width="142" height="38" rx="7" fill="#162238"/>
+  <text x="925" y="287" text-anchor="middle" fill="#e2e8f0" font-size="11" class="mono">CI/CD Runners</text>
+  <rect x="1006" y="264" width="142" height="38" rx="7" fill="#162238"/>
+  <text x="1077" y="287" text-anchor="middle" fill="#e2e8f0" font-size="11" class="mono">Azure Bastion</text>
+  <rect x="854" y="310" width="294" height="36" rx="7" fill="#1b1c3a" stroke="#818cf8" stroke-opacity="0.45"/>
+  <text x="1001" y="332" text-anchor="middle" fill="#c7d2fe" font-size="11" class="mono">Security Tools • AMA / Log Analytics / DCR</text>
+</svg>
