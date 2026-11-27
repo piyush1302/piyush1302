@@ -248,12 +248,12 @@ flowchart LR
 | **Observability & FinOps** | Azure Monitor (AMA/DCR), Log Analytics, Dynatrace, Datadog, Prometheus, Grafana, Application Insights, Azure Cost Management |
 | **Scripting & Automation** | Python, Bash, PowerShell |
 
-### Signature DevSecOps, GitOps, MLOps & AIOps Initiatives
+### Signature DevSecOps, GitOps, MLOps & AIOps Repositories
 
-| Initiative | Scope & Engineering Highlights |
+| Repository | Scope & Engineering Highlights |
 | :--- | :--- |
-| **`azure-caf-terraform-landing-zone`** | Modular multi-subscription Azure CAF Landing Zone with Hub-and-Spoke networking, Azure Policy (`CIS`/`MCSB`), Blob-locked Remote State, Checkov/Trivy/Infracost gates, and nightly drift detection |
-| **`aks-gitops-argocd-platform`** | Declarative AKS multi-environment GitOps platform using Argo CD App-of-Apps, Helm/Kustomize, Workload Identity, Private Endpoints, and automated canary rollbacks |
-| **`aiops-aks-troubleshooting-agent`** | Agentic AIOps assistant correlating Kubernetes pod events, Prometheus metrics, and container logs to automate root-cause diagnostics and remediation runbooks |
-| **`azure-mlops-devsecops-pipeline`** | End-to-end MLOps CI/CD/CT pipeline on Azure DevOps & AKS with dataset/model versioning, automated evaluation gates, Trivy container hardening, and private deployment |
-| **`aiops-log-anomaly-analyzer`** | AI-powered telemetry analyzer ingesting Log Analytics, Dynatrace, and Datadog streams to cluster anomalies and trigger Teams/Slack/PagerDuty triage summaries |
+| **[`azure-caf-terraform-landing-zone`](https://github.com/piyush1302/azure-caf-terraform-landing-zone)** | Modular multi-subscription Azure CAF Landing Zone with Hub-and-Spoke networking, Azure Policy (`CIS`/`MCSB`), Blob-locked Remote State, Checkov/Trivy/Infracost gates, and nightly drift detection |
+| **[`aks-gitops-argocd-platform`](https://github.com/piyush1302/aks-gitops-argocd-platform)** | Declarative AKS multi-environment GitOps platform using Argo CD App-of-Apps, Helm/Kustomize, OPA Gatekeeper policies, Workload Identity, and automated rollbacks |
+| **[`aiops-aks-troubleshooting-agent`](https://github.com/piyush1302/aiops-aks-troubleshooting-agent)** | Agentic AIOps assistant correlating Kubernetes pod events, Prometheus metrics, and container logs to automate root-cause diagnostics and remediation runbooks |
+| **[`azure-mlops-devsecops-pipeline`](https://github.com/piyush1302/azure-mlops-devsecops-pipeline)** | End-to-end MLOps CI/CD/CT pipeline on Azure DevOps & AKS with dataset/model versioning, automated evaluation gates, Trivy container hardening, and private deployment |
+| **[`aiops-log-anomaly-analyzer`](https://github.com/piyush1302/aiops-log-anomaly-analyzer)** | AI-powered telemetry analyzer ingesting Log Analytics, Dynatrace, and Datadog streams with DCR noise filtering to cluster anomalies and route Teams/Slack/PagerDuty triage summaries |
