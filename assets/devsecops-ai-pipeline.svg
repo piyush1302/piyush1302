@@ -38,7 +38,7 @@
   </style>
 
   <rect x="4" y="4" width="1192" height="202" rx="16" fill="url(#pipeBg)" stroke="#1e293b" stroke-width="1.5"/>
-  <text x="36" y="38" fill="#a5b4fc" font-size="12" font-weight="700" letter-spacing="1.2" class="mono">DEVSECOPS &amp; TERRAFORM LANDING ZONE PIPELINE  •  TRUNK-BASED + AUTOMATED DRIFT CONTROL</text>
+  <text x="36" y="38" fill="#a5b4fc" font-size="12" font-weight="700" letter-spacing="1.2" class="mono">DEVSECOPS, GITOPS &amp; TERRAFORM LANDING ZONE PIPELINE  •  TRUNK-BASED + AUTOMATED DRIFT CONTROL</text>
 
   <!-- Backbone Track & Animated Sweep -->
   <line x1="60" y1="114" x2="1140" y2="114" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
@@ -94,5 +94,5 @@
   <text x="1032" y="138" fill="#94a3b8" font-size="10.5" class="mono">Locked Blob + RB</text>
 
   <!-- Footer Note -->
-  <text x="36" y="188" fill="#64748b" font-size="10.5" class="mono">Managed Identity Auth • Trivy Container Scan • Cloud-Init Middleware Bootstrapping • Automated Failure Rollback</text>
+  <text x="36" y="188" fill="#64748b" font-size="10.5" class="mono">Managed Identity Auth • Trivy Container Scan • Argo CD / Flux GitOps Sync • Cloud-Init • Automated Rollback</text>
 </svg>

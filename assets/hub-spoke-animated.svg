@@ -102,13 +102,13 @@
 
   <!-- Spoke 1: App & AI Workloads -->
   <rect x="834" y="64" width="332" height="142" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
-  <text x="854" y="92" fill="#34d399" font-size="14" font-weight="800" class="sans">Spoke 1: App &amp; AI Workloads VNet</text>
+  <text x="854" y="92" fill="#34d399" font-size="14" font-weight="800" class="sans">Spoke 1: App &amp; AKS Workloads VNet</text>
   <rect x="854" y="106" width="142" height="38" rx="7" fill="#162238"/>
   <text x="925" y="129" text-anchor="middle" fill="#e2e8f0" font-size="11" class="mono">App &amp; DB Tiers</text>
   <rect x="1006" y="106" width="142" height="38" rx="7" fill="#162238"/>
-  <text x="1077" y="129" text-anchor="middle" fill="#e2e8f0" font-size="11" class="mono">GPU AKS / vLLM</text>
+  <text x="1077" y="129" text-anchor="middle" fill="#e2e8f0" font-size="11" class="mono">AKS GitOps / MLOps</text>
   <rect x="854" y="154" width="294" height="36" rx="7" fill="#0b2922" stroke="#10b981" stroke-opacity="0.45"/>
-  <text x="1001" y="176" text-anchor="middle" fill="#a7f3d0" font-size="11" class="mono">Private Endpoints (KV, SQL, Storage, OpenAI)</text>
+  <text x="1001" y="176" text-anchor="middle" fill="#a7f3d0" font-size="11" class="mono">Private Endpoints (KV, SQL, ACR, Storage)</text>
 
   <!-- Spoke 2: Shared Services -->
   <rect x="834" y="222" width="332" height="138" rx="12" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
