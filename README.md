@@ -39,7 +39,4 @@ Coming soon:
 - Terraform Infrastructure Automation
 - AI-Powered Log Analyzer
 
-## 📫 Connect With Me
 
-- LinkedIn: [Your LinkedIn URL](YOUR_LINKEDIN_URL)
-- GitHub: [My Repositories](https://github.com/YOUR_USERNAME?tab=repositories)
